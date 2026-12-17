@@ -1,0 +1,32 @@
+<section class="oc3-section oc3-bleed oc3-contact" aria-labelledby="oc3-contact-title">
+  <div class="oc3-container">
+    <div class="oc3-contact-inner">
+      <div class="oc3-contact-head">
+        <p class="oc3-eyebrow">CONTACT</p>
+        <h2 id="oc3-contact-title" class="oc3-title">{{ include.title | default: "교육 문의" }}</h2>
+        <p class="oc3-lead">{{ include.lead | default: "과정과 일정을 알려 주시면, 현장에 맞춰 제안드립니다." }}</p>
+      </div>
+      <div class="oc3-contact-body">
+        <a class="oc3-contact-mail" href="mailto:onncom@yonsei.ac.kr">onncom@yonsei.ac.kr</a>
+        <dl class="oc3-contact-list">
+          <div>
+            <dt>전화</dt>
+            <dd><a href="tel:01067570220">010-6757-0220</a></dd>
+          </div>
+          <div>
+            <dt>주소</dt>
+            <dd>전라남도 순천시 왕궁길 65</dd>
+          </div>
+          <div>
+            <dt>웹사이트</dt>
+            <dd>onncom.github.io</dd>
+          </div>
+        </dl>
+        <div class="oc3-contact-actions">
+          <a class="oc3-btn oc3-btn-solid" href="{{ '/contact/' | relative_url }}">교육 문의하기 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="oc3-btn oc3-btn-outline" href="mailto:onncom@yonsei.ac.kr">이메일로 문의하기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

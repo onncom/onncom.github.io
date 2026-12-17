@@ -1,0 +1,222 @@
+/* ==========================================================================
+   On & Company — BRAIN LAB (v5 홈 섹션 · /brain-lab/ 전용 페이지)
+   출처: documents/onncom-brain-lab-preview/_embed_section_light.html (홈 섹션, .blab)
+         documents/onncom-brain-lab-preview/index-light.html (전용 페이지, .blab-page)
+   v5 홈 스타일(흰 바탕 · 딥그린 · Noto Serif KR 포인트)에 맞춘 밝은 버전.
+   ========================================================================== */
+
+/* ---------- 홈 섹션 (.blab) ---------- */
+.blab{
+  width:100vw;max-width:100vw;left:50%;margin-left:-50vw;
+  --blab-bg:#ffffff;--blab-panel:#ffffff;--blab-line:#DCE5E1;--blab-line-2:#CFDED6;
+  --blab-ink:#203139;--blab-muted:#5C6A64;--blab-soft:#7E8F8A;--blab-green:#14483A;--blab-green-2:#34705B;--blab-mint:#EFF7F1;
+  --blab-serif:'Noto Serif KR','Nanum Myeongjo','Apple SD Gothic Neo',serif;
+  --blab-sans:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+  position:relative;isolation:isolate;padding:5.4rem 0 5.6rem;color:var(--blab-ink);
+  background:linear-gradient(180deg,#F5FAF7 0%,#FFFFFF 62%,#FBFDFC 100%);
+  border-top:1px solid var(--blab-line);border-bottom:1px solid var(--blab-line);
+  font-family:var(--blab-sans);word-break:keep-all;
+}
+.blab *{box-sizing:border-box}
+.blab-inner{width:100%;max-width:1160px;margin:0 auto;padding:0 36px}
+.blab-head{max-width:720px}
+.blab-eyebrow{margin:0 0 1.05rem;font-family:var(--blab-sans);font-size:.72rem;font-weight:600;letter-spacing:.24em;color:var(--blab-green-2)}
+.blab h2{margin:0 0 1.1rem;font-family:var(--blab-serif);font-size:clamp(1.9rem,3.1vw,2.5rem);font-weight:600;line-height:1.34;letter-spacing:-.02em;color:var(--blab-green)}
+.blab-lead{margin:0;max-width:660px;font-size:1rem;line-height:1.8;color:#5C6A64}
+.blab-grid{display:grid;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr);gap:20px;margin-top:2.5rem;align-items:start}
+.blab-stage{position:relative;border:1px solid var(--blab-line);border-radius:18px;padding:20px;
+  background:var(--blab-panel);box-shadow:0 16px 44px rgba(20,72,58,.06)}
+.blab-stage-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.blab-stage-head strong{font-size:16px;font-weight:600;color:var(--blab-ink)}
+.blab-views{display:flex;gap:6px}
+.blab button{font:inherit;cursor:pointer;color:#41564F;background:#ffffff;
+  border:1px solid var(--blab-line-2);border-radius:8px;padding:8px 12px;font-size:13.5px}
+.blab button:hover{background:#F1F7F4;border-color:#B9CFC6}
+.blab button[aria-pressed="true"]{background:var(--blab-green);color:#ffffff;border-color:var(--blab-green);font-weight:700}
+.blab button:focus-visible,.blab a:focus-visible{outline:3px solid #E4A364;outline-offset:3px}
+.blab-canvas-wrap{margin-top:12px;border:1px solid #E8EFEC;border-radius:12px;overflow:hidden;
+  background:radial-gradient(ellipse at 45% 50%,#ffffff 0%,#F3F8F7 88%)}
+.blab canvas{display:block;width:100%;aspect-ratio:720/490;cursor:pointer}
+.blab-legend{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.blab-legend button{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;padding:7px 10px;border-radius:7px}
+.blab-legend button[aria-pressed="true"]{background:#EDF6F2;color:var(--blab-ink);border-color:var(--c)}
+.blab-dot{width:10px;height:10px;border-radius:50%;background:var(--c);display:inline-block;flex:none}
+.blab-detail{border:1px solid var(--blab-line);border-radius:18px;padding:26px 26px 28px;min-height:0;
+  background:var(--blab-panel);box-shadow:0 16px 44px rgba(20,72,58,.06)}
+.blab-kicker{font-size:11.5px;letter-spacing:.16em;font-weight:700;color:var(--blab-green-2);margin:0 0 8px}
+.blab-detail h3{margin:0;font-family:var(--blab-serif);font-size:1.5rem;line-height:1.32;letter-spacing:-.01em;color:#1c3e43}
+.blab-sub{margin:.4rem 0 1.05rem;font-size:.9rem;color:var(--blab-soft)}
+.blab-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 1.15rem}
+.blab-chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:#215b56;background:#EEF7F4;
+  border:1px solid #D4E6E0;border-radius:5px;padding:4px 9px}
+button.blab-chip{cursor:pointer;font-family:inherit}
+button.blab-chip:hover{background:#E4F2EC}
+.blab-block{border-top:1px solid #E8EFEC;padding:15px 0 2px}
+.blab-block h4{margin:0 0 7px;font-size:13.5px;font-weight:600;color:var(--blab-green-2);letter-spacing:.01em}
+.blab-block p{margin:0 0 9px;font-size:.94rem;line-height:1.75;color:#3C4F4A}
+.blab-block p.blab-muted{color:#64766F;font-size:.89rem}
+.blab-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-top:1.8rem;flex-wrap:wrap}
+.blab-programs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;flex:1 1 640px}
+.blab-programs button{text-align:left;padding:12px 13px;min-height:66px;border-radius:10px;background:#F8FBFA;color:#33453F;border:1px solid #E3ECE8}
+.blab-programs button strong{display:block;font-size:13.5px;font-weight:600}
+.blab-programs .blab-no{margin-right:7px;font-variant-numeric:tabular-nums;color:var(--blab-green-2);font-weight:700}
+.blab-programs button small{display:block;font-size:11.5px;color:#7C8C86;margin-top:3px}
+.blab-programs button[aria-pressed="true"]{background:#E3F1EA;border-color:#8FBFAE;color:#144b43}
+.blab-programs button[aria-pressed="true"] .blab-no{color:#176c65}
+.blab-cta{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.6rem;border-radius:999px;
+  background:var(--blab-green);color:#ffffff;font-size:.9rem;font-weight:600;text-decoration:none;
+  box-shadow:0 12px 28px rgba(20,72,58,.18);white-space:nowrap}
+.blab-cta:hover{background:#0E3229;color:#ffffff;text-decoration:none}
+.blab-note{margin:1.5rem 0 0;font-size:.78rem;line-height:1.75;color:#7E8F8A}
+@media(max-width:980px){
+  .blab{padding:4.4rem 0 4.6rem}
+  .blab-grid{grid-template-columns:1fr;margin-top:2rem}
+  .blab-programs{grid-template-columns:repeat(2,minmax(0,1fr));flex:1 1 100%}
+}
+@media(max-width:560px){
+  .blab-inner{padding:0 18px}
+  .blab-programs{grid-template-columns:1fr}
+}
+
+.blab-sources {
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--blab-line);
+  padding-top: 1rem;
+}
+.blab-sources summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--blab-green-2);
+}
+.blab-sources ul {
+  margin: 0.7rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+.blab-sources li {
+  font-size: 0.78rem;
+  line-height: 1.7;
+  color: #64766F;
+}
+.blab-sources a {
+  color: var(--blab-green-2);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.blab-sources a:hover {
+  color: var(--blab-green);
+}
+
+/* ---------- /brain-lab/ 전용 페이지 (.blab-page) ---------- */
+.blab-page {
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --line: #dce5e7;
+  --ink: #203139;
+  --muted: #586c76;
+  --mint: #176c65;
+  padding-top: 4.5rem;
+  background: #ffffff;
+}
+.blab-page h1,
+.blab-page h2,
+.blab-page h3 {
+  font-family: inherit;
+  font-weight: 700;
+  letter-spacing: normal;
+  color: var(--ink);
+}
+.blab-page p {
+  line-height: inherit;
+}
+.blab-page a:hover {
+  color: #0f4f4a;
+}
+.blab-page {margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.55}
+.blab-page button,.blab-page a {font:inherit}
+.blab-page button {cursor:pointer;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.blab-page button:hover {background:#f1f7f6}
+.blab-page button:focus-visible,.blab-page a:focus-visible {outline:3px solid #e4a364;outline-offset:3px}
+.blab-page button[aria-pressed=true] {background:var(--mint);color:#ffffff;border-color:var(--mint);font-weight:700}
+.blab-page a {color:var(--mint)}
+.blab-page .blab-top {max-width:1440px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:24px 30px;border-bottom:1px solid var(--line)}
+.blab-page .blab-brand {font-weight:850;letter-spacing:.16em;color:var(--mint);font-size:clamp(13.5px,1.42vw,20px);white-space:nowrap}
+.blab-page .blab-brand span {color:#657c83;font-size:12px;letter-spacing:.08em;margin-left:9px}
+.blab-page .blab-main {max-width:1440px;margin:auto;padding:27px 30px 46px}
+.blab-page h1 {font-size:clamp(30px,3.5vw,50px);letter-spacing:-.07em;line-height:1.15;margin:4px 0 12px}
+.blab-page p {margin:0 0 12px}
+.blab-page .hero {display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:25px}
+.blab-page .hero p {color:var(--muted);margin:0}
+.blab-page .tabs,.blab-page .views {display:flex;gap:6px;flex-wrap:wrap}
+.blab-page .tabs button {padding:12px 17px}
+.blab-page .layout {display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:18px}
+.blab-page .panel {border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 5px 24px rgba(27,65,65,.055);overflow:hidden}
+.blab-page .brain-panel {padding:20px}
+.blab-page .headrow {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.blab-page .headrow strong {font-size:18px}
+.blab-page .views button {font-size:14px;padding:8px 12px}
+.blab-page .map {position:relative;margin-top:10px;background:radial-gradient(ellipse at 45% 50%,#ffffff 0%,#f3f8f8 86%);border-radius:12px;overflow:hidden}
+.blab-page .map canvas {width:100%;display:block;aspect-ratio:720/490;cursor:pointer}
+.blab-page .map-hint {position:absolute;left:14px;bottom:10px;font-size:12px;color:#586c76;pointer-events:none}
+.blab-page .legend {display:flex;flex-wrap:wrap;gap:7px;margin:15px 0 0}
+.blab-page .legend button {font-size:14px;padding:7px 10px;display:inline-flex;align-items:center;gap:7px;border-radius:7px}
+.blab-page .swatch {width:10px;height:10px;border-radius:50%;background:var(--c);display:inline-block;flex:none}
+.blab-page .legend button[aria-pressed=true] {background:#eef7f5;color:#203139;border-color:color-mix(in srgb,var(--c),#315c5e 32%)}
+.blab-page .detail {padding:25px;min-height:550px}
+.blab-page .eyebrow {font-size:13px;color:var(--mint);font-weight:700;letter-spacing:.05em;margin-bottom:8px}
+.blab-page .detail h2 {margin:0;font-size:32px;letter-spacing:-.05em;line-height:1.2}
+.blab-page .english {font-size:15px;color:var(--muted);margin:5px 0 16px}
+.blab-page .taglist {display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.blab-page .tag {font-size:14px;color:#215b56;background:#eef7f4;border:1px solid #d4e6e0;border-radius:5px;padding:4px 9px}
+.blab-page .block {border-top:1px solid var(--line);padding:17px 0 4px}
+.blab-page .block h3 {font-size:15px;color:var(--mint);margin:0 0 8px}
+.blab-page .block p {font-size:16px;margin:0 0 10px}
+.blab-page .activity {background:#edf6f3;border-radius:9px;padding:14px;margin:6px 0 9px}
+.blab-page .activity strong {display:block;margin-bottom:6px}
+.blab-page .activity small {font-size:14px;color:#3d625e}
+.blab-page .programs {margin:17px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.blab-page .programs button {text-align:left;padding:13px;background:#f8fbfb;min-height:77px}
+.blab-page .programs button[aria-pressed=true] {background:#e0f1eb;color:#164b43;border-color:#77baac}
+.blab-page .programs small {display:block;font-size:12px;opacity:.76;margin-top:4px}
+.blab-page .sectiontitle {font-size:18px;margin:24px 0 7px}
+.blab-page .note {font-size:14px;color:var(--muted);margin-top:18px;line-height:1.65}
+.blab-page .sources {margin-top:18px;border-top:1px solid var(--line);padding-top:13px}
+.blab-page .sources summary {cursor:pointer;color:var(--muted);font-size:14px}
+.blab-page .sources li {font-size:14px;margin:7px 0}
+.blab-page .network {display:flex;gap:7px;flex-wrap:wrap}
+.blab-page .network button {font-size:14px;padding:7px 10px;display:flex;align-items:center;gap:7px}
+@media(max-width:950px) {.blab-page .layout {grid-template-columns:1fr}
+.blab-page .hero {align-items:flex-start;flex-direction:column}
+.blab-page .detail {min-height:0}
+.blab-page .programs {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px) {.blab-page .blab-top {padding:17px}
+.blab-page .blab-brand span {display:none}
+.blab-page .blab-main {padding:20px 13px}
+.blab-page .brain-panel,.blab-page .detail {padding:15px}
+.blab-page .detail h2 {font-size:28px}
+.blab-page .map-hint {font-size:11px}
+.blab-page .legend {gap:5px}
+.blab-page .legend button {padding:6px 8px}
+.blab-page .programs {gap:7px}}
+.blab-page .hero>div:first-child {min-width:0;flex:1}
+.blab-page .hero .tabs {flex-shrink:0}
+.blab-page .hero-accent {color:var(--mint)}
+.blab-page .hero .hero-description {max-width:760px;line-height:1.65;font-size:17px;word-break:keep-all}
+.blab-page .hero h1 {word-break:keep-all}
+@media(max-width:520px) {.blab-page .hero .hero-description {font-size:16px}}
+
+@media (max-width: 767.98px) {
+  .blab-page {
+    padding-top: 4.6rem;
+  }
+}
+@media (max-width: 520px) {
+  .blab-page {
+    padding-top: 4.4rem;
+  }
+}

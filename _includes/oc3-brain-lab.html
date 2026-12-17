@@ -1,0 +1,44 @@
+<section class="blab" id="brain-lab" aria-labelledby="blab-title">
+  <div class="blab-inner">
+    <header class="blab-head">
+      <p class="blab-eyebrow">ON&amp;COMPANY · BRAIN LAB</p>
+      <h2 id="blab-title">뇌를 이해하면 교육이 달라집니다.</h2>
+      <p class="blab-lead">뇌인지과학과 조직심리학을 기반으로 인간의 사고, 감정, 행동 특성을 이해하고 실질적인 행동변화와 조직성과로 이어지는 교육을 설계합니다.</p>
+    </header>
+
+    <div class="blab-grid">
+      <div class="blab-stage">
+        <div class="blab-stage-head">
+          <strong id="blab-map-title">뇌 구조 지도</strong>
+          <div class="blab-views" role="group" aria-label="뇌 보기 전환">
+            <button type="button" data-view="outer" aria-pressed="true">겉면</button>
+            <button type="button" data-view="inner" aria-pressed="false">내부 구조</button>
+          </div>
+        </div>
+        <div class="blab-canvas-wrap">
+          <canvas id="blabCanvas" width="1440" height="980" aria-label="뇌 구조 그림: 아래 부위 버튼으로도 선택할 수 있습니다"></canvas>
+        </div>
+        <div class="blab-legend" id="blabLegend" aria-label="뇌 부위 선택"></div>
+      </div>
+      <article class="blab-detail" id="blabDetail" aria-live="polite"></article>
+    </div>
+
+    <div class="blab-foot">
+      <div class="blab-programs" id="blabPrograms"></div>
+      <a class="blab-cta" href="{{ '/brain-lab/' | relative_url }}">뇌 지도로 체험하기 <span aria-hidden="true">→</span></a>
+    </div>
+    <p class="blab-note">뇌 부위와 교육 활동의 연결은 인지 및 행동 기능을 설명하기 위한 예시입니다. 실제 학습과 행동은 여러 뇌 영역 및 네트워크의 협력으로 이루어집니다. 색은 구조 구분을 위한 것이며 뇌 활성 정도나 교육 효과를 측정한 결과가 아닙니다.</p>
+
+    <details class="blab-sources">
+      <summary>과학적 근거 및 참고 자료</summary>
+      <ul>
+        <li><a target="_blank" rel="noopener" href="https://www.ninds.nih.gov/health-information/public-education/brain-basics">NIH/NINDS · Brain Basics</a> — 주요 뇌 구조와 기본 기능</li>
+        <li><a target="_blank" rel="noopener" href="https://www.brainfacts.org/thinking-sensing-and-behaving/thinking-and-awareness/2023/decision-making">Society for Neuroscience · Important Brain Regions for Decision-Making</a> — 전전두피질과 정서·동기 관련 영역의 상호작용</li>
+        <li><a target="_blank" rel="noopener" href="https://www.brainfacts.org/thinking-sensing-and-behaving/learning-and-memory/2024/harnessing-the-brain-the-neuroscience-behind-how-we-learn-102824">BrainFacts · The Neuroscience Behind How We Learn</a> — 기억과 습관 학습</li>
+        <li><a target="_blank" rel="noopener" href="https://nap.nationalacademies.org/initiative/committee-on-how-people-learn-ii-the-science-and-practice-of-learning">National Academies · How People Learn II (2018)</a> — 학습의 인지·사회·문화적 맥락</li>
+        <li><a target="_blank" rel="noopener" href="https://doi.org/10.1177/1529100612453266">Dunlosky et al. (2013)</a> — 인출 연습, 분산 학습에 관한 연구 검토</li>
+      </ul>
+    </details>
+  </div>
+</section>
+<script src="{{ '/assets/js/oc3-brain-lab.js' | relative_url }}"></script>

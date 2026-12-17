@@ -11,6 +11,7 @@
 
 # Name of website
 title: 온앤컴퍼니
+language: ko
 
 # Your name to show in the footer
 author: 옥순심
@@ -21,8 +22,11 @@ author: 옥순심
 
 navbar-links:
   About Us: "aboutme"
+  Programs: "programs"
+  명사초청: "speakers"
   Post: "post"
   Categories: "categories"
+  교육문의: "contact"
 
 ################
 # --- Logo --- #
@@ -48,7 +52,7 @@ round-avatar: true
 # You can change the order that they show up on the page by changing the order here.
 # Uncomment the links you want to show and add your information to each one.
 social-network-links:
-  email: "charming_ok@naver.com"
+  email: "onncom@yonsei.ac.kr"
   #rss: true  # remove this line if you don't want to show an RSS link at the bottom
   facebook: simisimedaily
   instagram: hrdcurator_ok
@@ -161,6 +165,8 @@ footer-hover-col: "#0085A1"
 # For any extra visual customization, you can include additional CSS files in every page on your site
 site-css:
   - "/assets/css/custom-styles.css"
+  - "/assets/css/onncom-v3.css"
+  - "/assets/css/onncom-brain-lab.css"
 
 # If you have common JavaScript files that should be included in every page, list them here
 #site-js:
@@ -250,7 +256,7 @@ site-css:
 ################
 
 # Ruby Date Format to show dates of posts
-date_format: "%B %-d, %Y"
+date_format: "%Y. %m. %d"
 
 # Facebook App ID
 #fb_app_id: ""
