@@ -417,4 +417,115 @@ footer .footer-business a:focus {
   font-size: 0.82rem;
   color: #7C8884;
   text-align: right;
-} 
+}
+
+/* ==========================================================================
+   이용약관(/terms/) · 개인정보처리방침(/privacy/) 문서 전용 스타일 (2026-12-20)
+   - body.page-legal 스코프로만 적용해 다른 페이지 타이포그래피·레이아웃은 건드리지 않음
+   - 보통 기업 홈페이지 약관/방침처럼 작고 단정한 문서 톤
+   ========================================================================== */
+
+body.page-legal .intro-header {
+  margin: 6.25rem 0 1.25rem;
+}
+
+@media (min-width: 1200px) {
+  body.page-legal .intro-header {
+    margin: 7.25rem 0 1.5rem;
+  }
+}
+
+body.page-legal .intro-header .page-heading h1 {
+  display: block !important;
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif !important;
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+  color: var(--oc-green-deep);
+}
+
+@media (min-width: 768px) {
+  body.page-legal .intro-header .page-heading h1 {
+    font-size: 1.625rem !important;
+  }
+}
+
+body.page-legal .intro-header .page-heading .page-subheading {
+  display: block;
+  margin: 0.55rem 0 0;
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: #6B7280;
+}
+
+body.page-legal .oc3-page {
+  padding: 0.25rem 0 1.5rem;
+}
+
+body.page-legal .oc3-prose {
+  max-width: 760px;
+}
+
+body.page-legal .oc3-prose h2,
+body.page-legal .oc3-prose h3 {
+  margin: 1.8rem 0 0.5rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid #E5E7EB;
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  font-size: 1.075rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: #1F2937;
+  word-break: keep-all;
+}
+
+body.page-legal .oc3-prose > h2:first-child {
+  margin-top: 0.25rem;
+}
+
+body.page-legal .oc3-prose h3 {
+  margin-top: 1.4rem;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 1rem;
+}
+
+body.page-legal .oc3-prose p {
+  margin: 0 0 0.6rem;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: #374151;
+  word-break: keep-all;
+}
+
+body.page-legal .oc3-prose ul,
+body.page-legal .oc3-prose ol {
+  margin: 0.35rem 0 0.85rem;
+  padding-left: 1.15rem;
+}
+
+body.page-legal .oc3-prose li {
+  margin-bottom: 0.3rem;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: #374151;
+  word-break: keep-all;
+}
+
+body.page-legal .oc3-prose li:last-child {
+  margin-bottom: 0;
+}
+
+body.page-legal .oc3-prose strong {
+  font-weight: 600;
+  color: #1F2937;
+}
+
+body.page-legal .oc3-prose > :last-child {
+  margin-bottom: 0;
+}

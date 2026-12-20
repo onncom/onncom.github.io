@@ -3,6 +3,7 @@ layout: page
 permalink: /privacy/
 title: 개인정보처리방침
 subtitle: (주)온앤컴퍼니는 교육 문의 과정에서 받은 개인정보를 안전하게 다룹니다
+body-class: page-legal
 ---
 
 <div class="oc3-page oc3-bleed" markdown="0">

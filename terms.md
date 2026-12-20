@@ -3,6 +3,7 @@ layout: page
 permalink: /terms/
 title: 이용약관
 subtitle: (주)온앤컴퍼니 홈페이지 이용에 관한 약관입니다
+body-class: page-legal
 ---
 
 <div class="oc3-page oc3-bleed" markdown="0">
