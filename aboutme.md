@@ -173,7 +173,7 @@ subtitle: 교육을 통해 새로운 가치를 창출하는 온앤컴퍼니
             </div>
             <div>
               <dt>주소</dt>
-              <dd>전라남도 순천시 왕궁길 65</dd>
+              <dd>본점 : 전라남도 순천시 왕궁길 65<br>대전지점 : 대전광역시 서구 대덕대로 239, 403호</dd>
             </div>
             <div>
               <dt>웹사이트</dt>
@@ -192,11 +192,12 @@ subtitle: 교육을 통해 새로운 가치를 창출하는 온앤컴퍼니
       <header class="oc3-section-head">
         <p class="oc3-eyebrow">LOCATION</p>
         <h2 id="about-map-title" class="oc3-title">찾아오시는 길</h2>
-        <p class="oc3-lead">전라남도 순천시 왕궁길 65</p>
+        <p class="oc3-lead">본점 : 전라남도 순천시 왕궁길 65<br>대전지점 : 대전광역시 서구 대덕대로 239, 403호</p>
       </header>
       <div class="map-responsive" style="margin-top: 2.2rem;">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3269.9857968090596!2d127.52835457620688!3d34.95696466941892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356e0e8ad2fb3e29%3A0x34cb622a08509d75!2z7JmV7KeA7ZiE64yAMeywqOyVhO2MjO2KuA!5e0!3m2!1sko!2skr!4v1739855879228!5m2!1sko!2skr" title="온앤컴퍼니 오시는 길" loading="lazy" allowfullscreen></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3269.9857968090596!2d127.52835457620688!3d34.95696466941892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356e0e8ad2fb3e29%3A0x34cb622a08509d75!2z7JmV7KeA7ZiE64yAMeywqOyVhO2MjO2KuA!5e0!3m2!1sko!2skr!4v1739855879228!5m2!1sko!2skr" title="온앤컴퍼니 본점 오시는 길" loading="lazy" allowfullscreen></iframe>
       </div>
+      <p class="oc3-map-caption">지도는 본점(순천) 기준입니다.</p>
     </section>
 
   </div>

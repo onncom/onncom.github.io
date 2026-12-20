@@ -37,10 +37,14 @@
        {% endif%}
 
       </p>
-      {% unless site.remove-ads %}<p class="theme-by text-muted">
-        Powered by
-        <a href="https://onandcompany.com">On&Company</a>
-      </p>{% endunless %}
+      <div class="footer-business">
+        <p class="text-muted"><span class="footer-business-item"><span class="footer-business-label">상호명</span> (주)온앤컴퍼니</span> <span class="footer-business-sep">|</span> <span class="footer-business-item"><span class="footer-business-label">대표자</span> 옥순심</span> <span class="footer-business-sep">|</span> <span class="footer-business-item"><span class="footer-business-label">사업자등록번호</span> 650-87-02973</span></p>
+        <p class="text-muted"><span class="footer-business-item"><span class="footer-business-label">본점</span> 전라남도 순천시 왕궁길 65</span> <span class="footer-business-sep">|</span> <span class="footer-business-item"><span class="footer-business-label">대전지점</span> 대전광역시 서구 대덕대로 239, 403호</span></p>
+        <p class="text-muted"><span class="footer-business-item"><span class="footer-business-label">연락처</span> <a href="tel:01067570220">010-6757-0220</a></span> <span class="footer-business-sep">|</span> <span class="footer-business-item"><span class="footer-business-label">이메일</span> <a href="mailto:onncom@yonsei.ac.kr">onncom@yonsei.ac.kr</a></span></p>
+      </div>
+      <p class="theme-by text-muted">
+        Copyright ⓒ {{ site.time | date: '%Y' }} (주)온앤컴퍼니 All rights reserved.
+      </p>
       </div>
     </div>
   </div>
