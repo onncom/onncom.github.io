@@ -331,6 +331,30 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 0.3rem;
 }
 
+/* 푸터 약관 링크 */
+footer .footer-legal {
+  margin: -0.9rem 0 0;
+  text-align: center;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+footer .footer-legal a {
+  color: #4F5D57;
+  text-decoration: none;
+}
+
+footer .footer-legal a:hover,
+footer .footer-legal a:focus {
+  color: var(--oc-green);
+  text-decoration: underline;
+}
+
+footer .footer-legal-sep {
+  margin: 0 0.55rem;
+  opacity: 0.45;
+}
+
 /* 푸터 사업자 정보 */
 footer .footer-business {
   margin-top: 0.9rem;

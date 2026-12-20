@@ -10,7 +10,9 @@
 ############################
 
 # Name of website
-title: 온앤컴퍼니
+title: "(주)온앤컴퍼니 | 교육·워크숍·컨설팅 전문"
+# Short brand shown in the top navigation bar (falls back to title)
+navbar-title: "온앤컴퍼니"
 language: ko
 
 # Your name to show in the footer

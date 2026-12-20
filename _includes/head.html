@@ -13,7 +13,9 @@
   {% endcapture %}
 
   {% capture title %}
-    {%- if site.title and site.title-on-all-pages and (site.title != pagetitle) -%}
+    {%- if page.share-title -%}
+      {{ pagetitle }}
+    {%- elsif site.title and site.title-on-all-pages and (site.title != pagetitle) -%}
       {{ pagetitle }} | {{ site.title }}
     {%- else -%}
       {{ pagetitle }}
