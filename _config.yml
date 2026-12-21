@@ -45,6 +45,14 @@ round-avatar: true
 # then specify the following parameter
 #title-img: /path/to/image
 
+###############################
+# --- Social share image --- #
+###############################
+
+# Default Open Graph / Twitter share image (1200x630). Used when a page or post
+# does not define its own share-img, cover-img, or thumbnail-img.
+share-img: "/assets/img/og-image-v20.png"
+
 
 #####################################
 # --- Footer social media links --- #
